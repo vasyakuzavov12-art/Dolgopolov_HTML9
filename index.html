@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Барабанная установка · Лабораторная № 9</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="index.js"></script>
+</head>
+<body>
+<main>
+  <header><b>JS / 09</b><span>Долгополов Олег · ПИз-231</span></header>
+  <h1 id="title">Барабанная установка</h1>
+  <p>Нажимайте на инструменты или играйте клавишами W A S D J K L в любой раскладке.</p>
+  <div class="set">
+    <button class="w drum" data-sound="tom-1"><kbd>W</kbd><img src="images/tom1.png" alt="">Том 1</button>
+    <button class="a drum" data-sound="tom-2"><kbd>A</kbd><img src="images/tom2.png" alt="">Том 2</button>
+    <button class="s drum" data-sound="tom-3"><kbd>S</kbd><img src="images/tom3.png" alt="">Том 3</button>
+    <button class="d drum" data-sound="tom-4"><kbd>D</kbd><img src="images/tom4.png" alt="">Том 4</button>
+    <button class="j drum" data-sound="snare"><kbd>J</kbd><img src="images/snare.png" alt="">Малый барабан</button>
+    <button class="k drum" data-sound="crash"><kbd>K</kbd><img src="images/crash.png" alt="">Тарелка</button>
+    <button class="l drum" data-sound="kick-bass"><kbd>L</kbd><img src="images/kick.png" alt="">Бас-барабан</button>
+  </div>
+  <footer><label>Громкость <input id="volume" type="range" min="0" max="100" value="65"></label>
+  <output id="level">65%</output><span id="status" role="status"></span></footer>
+</main>
+</body>
+</html>
